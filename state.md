@@ -37,8 +37,8 @@ class CustomComponent extends Component{
 }
 ```
 
-#hook after state changed
-//document.getElementById("myBtn").disabled = true;
+# hook after state changed
+
 ```php
 class CustomComponent extends Component{
     var $state = ['counter' => 1];
