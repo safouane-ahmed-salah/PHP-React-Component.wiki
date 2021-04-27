@@ -19,7 +19,7 @@ class CustomComponent extends Component{
 ```
 
 # usage 2: 
-### using old state;
+### using old state
 ```php
 class CustomComponent extends Component{
     var $state = ['counter' => 1];
