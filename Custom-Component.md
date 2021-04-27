@@ -6,7 +6,7 @@ use React\Component;
 
 class CustomComponent extends Component{
    function render(){
-      return new dev('I am custom component');
+      return new div('I am custom component');
    }
 }
 ```
@@ -16,8 +16,8 @@ it is also allowed to have multiple component returned
 class CustomComponent extends Component{
    function render(){
       return [
-        new dev('first component'),
-        new dev('another component'),
+        new div('first component'),
+        new div('another component'),
       ];
    }
 }
@@ -27,5 +27,5 @@ to render a component
 ```php
 echo new CustomComponent;
 
-echo new CustomComponent([new dev('hello')], ['prop1'=> 'prop1_value']); //or with children and props
+echo new CustomComponent([new div('hello')], ['prop1'=> 'prop1_value']); //or with children and props
 ```
