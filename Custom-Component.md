@@ -15,9 +15,10 @@ it is also allowed to have multiple component returned
 ```php
 class CustomComponent extends Component{
    function render(){
+      //here can access children and props
       return [
-        new div('first component'),
-        new div('another component'),
+        new div('first component', $this->props), //pass props to this div
+        new div($this->children), //pass children to this div
       ];
    }
 }
@@ -27,5 +28,5 @@ to render a component
 ```php
 echo new CustomComponent;
 
-echo new CustomComponent([new div('hello')], ['prop1'=> 'prop1_value']); //or with children and props
+echo new CustomComponent(new div('hello'), ['style'=> 'background:red']); //or with children and props
 ```
