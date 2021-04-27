@@ -1,4 +1,5 @@
-# usage 1: ### passing the value directly in setState
+# usage 1: 
+### passing the value directly in setState
 
 ```php
 class CustomComponent extends Component{
@@ -17,7 +18,8 @@ class CustomComponent extends Component{
 }
 ```
 
-# usage 2: ### using old state;
+# usage 2: 
+### using old state;
 ```php
 class CustomComponent extends Component{
     var $state = ['counter' => 1];
