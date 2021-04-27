@@ -22,3 +22,10 @@ class CustomComponent extends Component{
    }
 }
 ```
+
+to render a component 
+```
+echo new CustomComponent;
+
+echo new CustomComponent([new dev('hello')], ['prop1'=> 'prop1_value']); //or with children and props
+```
