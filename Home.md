@@ -1,5 +1,9 @@
 Welcome to the PHP-React-Component wiki!
 
+# installation 
+`composer require phpreact/component`
+
+# usage
 The PHP-React-Component enable the web developer to code elegantly and produce the lightweight web page.
 
 simple as you can see here
